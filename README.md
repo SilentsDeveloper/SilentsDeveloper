@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,30:1a0b2e,70:3b0764,100:ff6b00&height=220&section=header&text=SILENTS&fontSize=80&fontColor=ffffff&fontAlignY=32&desc=Full-Stack%20%7C%20Game%20Developer%20%7C%20Creator&descAlignY=52&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,40:1a1025,80:2d1b3d,100:8b3a1a&height=240&section=header&text=SILENTS&fontSize=78&fontColor=e8e0d5&fontAlignY=35&desc=in%20the%20quiet%20of%20the%20rain&descAlignY=55&descSize=18" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=800&color=FF6B00&center=true&vCenter=true&multiline=true&width=700&height=80&lines=Building+the+future%2C+one+line+at+a+time;Dark+mode+forever+%E2%9A%A1;Code.+Create.+Conquer." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3500&pause=1200&color=C45C26&center=true&vCenter=true&multiline=true&width=680&height=90&lines=Some+nights+are+heavier+than+others;Code+keeps+me+company;Building+quietly+in+the+rain" alt="Typing SVG" />
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=SilentsDeveloper&style=for-the-badge&color=ff6b00&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/SilentsDeveloper?style=for-the-badge&color=a855f7&label=FOLLOWERS)
+<img src="https://komarev.com/ghpvc/?username=SilentsDeveloper&style=flat-square&color=8b3a1a&label=visitors" />
+<img src="https://img.shields.io/github/followers/SilentsDeveloper?style=flat-square&color=4a2c5a&label=followers" />
 
 </div>
 
@@ -27,28 +27,30 @@
 
 **فارسی**
 
-سلام، من **Silents** هستم 🔥  
+من **Silents** هستم.  
 
-برنامه‌نویس عاشق چالش‌های سخت و ایده‌های نو.  
-علاقه‌مند به ساخت سرورهای بازی، فول‌استک دولوپمنت  
-و کشف تکنولوژی‌های روز دنیا.  
+شب‌هایی هست که بارون می‌باره و خیابون‌ها خیس می‌شن،  
+و آدم فقط با کد و سکوت حال می‌کنه.  
 
-همیشه در حال یادگیری، ساختن و بهتر شدن هستم.  
-کد تمیز، معماری خوب و جزئیات برام مهمه.
+عاشق ساختن چیزام. سرورهای بازی، فول‌استک،  
+و هر چیزی که بتونه یه گوشه از این تنهایی رو پر کنه.  
+
+کد برام پناهگاهه. تمیز می‌نویسم، آروم پیش می‌رم.
 
 </td>
 <td width="50%" valign="top">
 
 **English**
 
-Hey, I'm **Silents** 🔥  
+I'm **Silents**.  
 
-A developer who loves hard challenges and fresh ideas.  
-Passionate about game servers, full-stack development  
-and exploring cutting-edge technologies.  
+Some nights the rain falls and the streets get wet,  
+and code becomes the only quiet company.  
 
-Always learning, building and leveling up.  
-Clean code, solid architecture and attention to detail matter to me.
+I build things — game servers, full-stack apps,  
+anything that fills a little of the silence.  
+
+Code is my shelter. I write it clean and keep moving.
 
 </td>
 </tr>
@@ -58,7 +60,22 @@ Clean code, solid architecture and attention to detail matter to me.
 
 <div align="center">
 
-### 🛠️ Tech Stack
+### 🌧️ Currently Focusing On
+
+</div>
+
+```text
+→ High-performance MTA servers
+→ Modern full-stack development
+→ Clean architecture & system design
+→ Quiet side projects that matter to me
+```
+
+---
+
+<div align="center">
+
+### 🛠️ Skills
 
 </div>
 
@@ -66,60 +83,121 @@ Clean code, solid architecture and attention to detail matter to me.
 
 **Languages**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=lua,js,ts,python,html,css" />
-</p>
+| Skill       | Level |
+|-------------|-------|
+| Lua         | ████████░░ 80% |
+| JavaScript  | ████████░░ 80% |
+| TypeScript  | ███████░░░ 70% |
+| Python      | ██████░░░░ 60% |
+| HTML / CSS  | █████████░ 90% |
 
-**Frameworks & Runtime**
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,express,tailwind" />
-</p>
-
-**Tools & Platforms**
+**Frameworks & Tools**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,express,tailwind,git,github,linux,docker,vscode" />
 </p>
 
 **Game Development**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MTA:SA-FF6B00?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJMMTkuMDkgOC4yNkwxMiAyMiA0LjkxIDguMjZMMTIgMloiLz48L3N2Zz4=&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
-  <img src="https://img.shields.io/badge/Server%20Dev-A855F7?style=for-the-badge&logo=serverless&logoColor=white" />
+  <img src="https://img.shields.io/badge/MTA:SA-8b3a1a?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJMMTkuMDkgOC4yNkwxMiAyMiA0LjkxIDguMjZMMTIgMloiLz48L3N2Zz4=" />
+  <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" />
+  <img src="https://img.shields.io/badge/Server%20Development-4a2c5a?style=flat-square" />
 </p>
 
 ---
 
 <div align="center">
 
-### 🚀 Currently Focusing On
+### 🗂️ Featured Projects
 
 </div>
 
-```text
-→ Building high-performance MTA servers
-→ Mastering modern full-stack development
-→ Exploring system design & clean architecture
-→ Creating cool side projects
-```
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**MTA Server Projects**  
+Building and maintaining high-performance  
+Multi Theft Auto servers.  
+
+`Private • Ongoing`
+
+</td>
+<td width="50%" valign="top">
+
+**Full-Stack Experiments**  
+Quiet personal projects exploring  
+modern web technologies.  
+
+`Coming soon`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**System Design Notes**  
+Learning and documenting clean  
+architecture patterns.  
+
+`In progress`
+
+</td>
+<td width="50%" valign="top">
+
+**Side Tools**  
+Small utilities I build when  
+the night feels too long.  
+
+`Personal`
+
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
 
-### 🔗 Connect With Me
+### 🌐 Languages
 
-<p>
-  <a href="#"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://twitter.com/AmirHsilentS"><img src="https://img.shields.io/badge/X%20%2F%20Twitter-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Persian-Native-8b3a1a?style=flat-square" />
+  <img src="https://img.shields.io/badge/English-Professional-4a2c5a?style=flat-square" />
 </p>
 
-<small>لینک‌ها رو خودت پر کن</small>
+---
+
+<div align="center">
+
+### 🌑 A Few Things About Me
+
+</div>
+
+- I write most of my best code after midnight  
+- Rain and quiet streets clear my head  
+- I prefer depth over noise  
+- Broken things can still be rebuilt  
+- Music and code keep the loneliness company  
+
+---
+
+<div align="center">
+
+### 🔗 Find Me
+
+<p>
+  <a href="#"><img src="https://img.shields.io/badge/Discord-2b2b2b?style=flat-square&logo=discord&logoColor=7289da" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Telegram-2b2b2b?style=flat-square&logo=telegram&logoColor=26A5E4" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Instagram-2b2b2b?style=flat-square&logo=instagram&logoColor=E4405F" /></a>
+  <a href="https://twitter.com/AmirHsilentS"><img src="https://img.shields.io/badge/X-2b2b2b?style=flat-square&logo=x&logoColor=white" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Email-2b2b2b?style=flat-square&logo=gmail&logoColor=D14836" /></a>
+</p>
+
+<sub>لینک‌ها رو خودت جایگزین کن</sub>
 
 </div>
 
@@ -129,16 +207,16 @@ Clean code, solid architecture and attention to detail matter to me.
 
 ### 📊 GitHub Analytics
 
-<img src="https://github-readme-stats.vercel.app/api?username=SilentsDeveloper&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B00&icon_color=A855F7&text_color=E5E5E5&ring_color=FF6B00" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SilentsDeveloper&theme=radical&hide_border=true&background=0D1117&ring=FF6B00&fire=A855F7&currStreakLabel=FF6B00&sideLabels=A855F7" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=SilentsDeveloper&show_icons=true&theme=dark&hide_border=true&bg_color=0a0a0a&title_color=C45C26&icon_color=6b4c7a&text_color=c8c0b8&ring_color=8b3a1a" height="160"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=SilentsDeveloper&theme=dark&hide_border=true&background=0a0a0a&ring=8b3a1a&fire=6b4c7a&currStreakLabel=C45C26&sideLabels=6b4c7a" height="160"/>
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SilentsDeveloper&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B00&text_color=E5E5E5" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SilentsDeveloper&layout=compact&theme=dark&hide_border=true&bg_color=0a0a0a&title_color=C45C26&text_color=c8c0b8" height="160"/>
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=SilentsDeveloper&theme=radical&no-frame=true&no-bg=false&column=4&margin-w=15&margin-h=15" />
+<img src="https://github-profile-trophy.vercel.app/?username=SilentsDeveloper&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=12&margin-h=12" />
 
 </div>
 
@@ -146,9 +224,9 @@ Clean code, solid architecture and attention to detail matter to me.
 
 <div align="center">
 
-### 📈 Contribution Graph
+### 📈 Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SilentsDeveloper&bg_color=0d1117&color=ff6b00&line=a855f7&point=ffffff&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SilentsDeveloper&bg_color=0a0a0a&color=c45c26&line=6b4c7a&point=c8c0b8&area=true&hide_border=true&area_color=2d1b3d" width="100%"/>
 
 </div>
 
@@ -156,9 +234,23 @@ Clean code, solid architecture and attention to detail matter to me.
 
 <div align="center">
 
-### 💬 Random Dev Quote
+### 🐍 Contribution Snake
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+<br/>
+
+<img src="https://raw.githubusercontent.com/SilentsDeveloper/SilentsDeveloper/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+
+<sub>اگر مار نمایش داده نشد، بعداً با GitHub Action فعال می‌شه</sub>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💬 Quote
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
 
 </div>
 
@@ -168,19 +260,17 @@ Clean code, solid architecture and attention to detail matter to me.
 
 <br/>
 
-**"Code is poetry written in logic"**
+*“In the rain, even silence has a sound.”*
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6b00,40:3b0764,100:0d0d0d&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b3a1a,50:2d1b3d,100:0a0a0a&height=100&section=footer" width="100%"/>
 
-**© 2026 Silents**  •  Built with 💜 & 🔥  •  All rights reserved
+**© 2026 Silents**  •  written in the quiet hours
 
 </div>
 
 <!--
-═══════════════════════════════════════════════════════════════
-  This profile README is original content.
-  Unauthorized cloning, scraping or redistribution is prohibited.
-═══════════════════════════════════════════════════════════════
+This profile is personal.
+Please do not clone or redistribute without permission.
 -->
