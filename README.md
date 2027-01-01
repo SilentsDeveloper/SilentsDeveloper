@@ -1,7 +1,6 @@
 <div align="center">
 
-<!-- Dark atmospheric header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,50:111827,100:0a0a0f&height=220&section=header&text=SILENTS&fontSize=62&fontColor=e5e7eb&fontAlignY=38&desc=Just%20Developer&descAlignY=58&descSize=22&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050508,40:0c0c12,100:050508&height=240&section=header&text=SILENTS&fontSize=68&fontColor=e8e8ed&fontAlignY=36&desc=Just%20Developer&descAlignY=56&descSize=20&animation=fadeIn" width="100%"/>
 
 <br/>
 
@@ -15,9 +14,9 @@
 
 <br/>
 
-[![X](https://img.shields.io/badge/X-@AmirHsilentS-0a0a0f?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AmirHsilentS)
-[![Instagram](https://img.shields.io/badge/Instagram-amirhoosin__silent-0a0a0f?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/amirhoosin_silent/)
-[![GitHub](https://img.shields.io/badge/GitHub-SilentsDeveloper-0a0a0f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SilentsDeveloper)
+[![X](https://img.shields.io/badge/X-@AmirHsilentS-050508?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AmirHsilentS)
+[![Instagram](https://img.shields.io/badge/Instagram-amirhoosin__silent-050508?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/amirhoosin_silent/)
+[![GitHub](https://img.shields.io/badge/GitHub-SilentsDeveloper-050508?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SilentsDeveloper)
 
 </div>
 
@@ -39,7 +38,18 @@
 - 🌧️ Obsessed with rainy atmospheres  
 - ☕ Coffee is non-negotiable  
 - 🎮 Experience with **Unity**, **Unreal Engine** and **Lua (MTA servers)**  
-- 🛠️ Currently focused on clean tools & browser extensions  
+- 🛠️ Building clean, local-first tools  
+
+<br/>
+
+---
+
+<br/>
+
+### 🔭 Currently focusing on
+
+Building quiet, practical tools that just work — without noise.  
+Exploring the calm side of development.
 
 <br/>
 
@@ -82,8 +92,8 @@
 > Full-page screenshot & PDF capture for Chrome, Edge & Brave.  
 > Bilingual (EN/FA) · Zero dependencies · 100% local · No tracking
 
-[![ScrollPress](https://img.shields.io/badge/Repo-ScrollPress-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SilentsDeveloper/ScrollPress)
-[![Website](https://img.shields.io/badge/Live-Website-0a0a0f?style=for-the-badge)](https://silentsdeveloper.github.io/ScrollPress/)
+[![ScrollPress](https://img.shields.io/badge/Repo-ScrollPress-0c0c12?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SilentsDeveloper/ScrollPress)
+[![Website](https://img.shields.io/badge/Live-Website-050508?style=for-the-badge)](https://silentsdeveloper.github.io/ScrollPress/)
 
 </div>
 
@@ -97,7 +107,7 @@
 
 - Worked on multiple **MTA:SA** servers (Lua scripting)
 - Game development with **Unity** & **Unreal Engine**
-- Building practical browser tools (like ScrollPress)
+- Building practical, privacy-respecting browser tools
 
 <br/>
 
@@ -109,8 +119,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SilentsDeveloper&show_icons=true&theme=dark&bg_color=0a0a0f&title_color=e5e7eb&icon_color=60a5fa&text_color=9ca3af&hide_border=true" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SilentsDeveloper&layout=compact&theme=dark&bg_color=0a0a0f&title_color=e5e7eb&text_color=9ca3af&hide_border=true" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=SilentsDeveloper&show_icons=true&theme=dark&bg_color=050508&title_color=e8e8ed&icon_color=7aa2f7&text_color=8b8b9a&hide_border=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SilentsDeveloper&layout=compact&theme=dark&bg_color=050508&title_color=e8e8ed&text_color=8b8b9a&hide_border=true" height="165"/>
 
 </div>
 
@@ -126,6 +136,6 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,50:111827,100:0a0a0f&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050508,50:0c0c12,100:050508&height=100&section=footer"/>
 
 </div>
